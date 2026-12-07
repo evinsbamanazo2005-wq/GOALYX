@@ -1,0 +1,12 @@
+{
+  "name": "goalyx",
+  "version": "1.0.0",
+  "description": "Application d'analyse et de statistiques des matchs de football",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
